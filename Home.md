@@ -1,5 +1,6 @@
 - Spin up a new server
 - Add DNS record pointing to the new server IP
 - SSH into server
+- Run apt update
+- Install python-is-python3 (required in latest version of Debian 11)
 - Follow instructions in readme 
-??? idk everything is broken 
